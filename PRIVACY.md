@@ -29,7 +29,7 @@ This policy explains what the Tradewynde Discord bot stores about you, why, and 
 
 ## What we don't store
 
-We don't store your Discord messages, email address, IP address, friends list or payment details. The bot works through slash commands, buttons and forms. Discord may deliver messages to the bot from channels it can see, but we don't use or save their contents.
+We don't store your Discord messages, email address, IP address, friends list or payment details. The bot works through slash commands, buttons and forms. It doesn't read or save your messages, and it doesn't ask Discord for access to message contents or server member lists.
 
 ## How we use it
 
