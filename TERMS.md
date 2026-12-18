@@ -47,6 +47,6 @@ If we change these terms, we'll update this page and the date at the top. Using 
 
 ## Contact
 
-Open an issue in [this repository](../../issues). Issues are public, so please don't include private information.
+To ask a question, or to report a bug, a player breaking these rules, or anything else wrong with the bot, open an issue in [this repository](../../issues). Issues are public, so please don't include private information. We read every report.
 
 Tradewynde isn't made or endorsed by Discord.

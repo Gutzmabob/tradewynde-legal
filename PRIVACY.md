@@ -49,7 +49,7 @@ We don't share it with anyone else.
 
 Your data is kept in a database on a computer that we run. We keep it while the game is running, including past seasons, unless you delete it. Daily backups are kept for about two weeks and then replaced. Technical logs are kept for about two weeks.
 
-We take reasonable steps to protect your data, but no system is perfectly secure.
+We take reasonable steps to protect your data, but no system is perfectly secure. If we learn that your data was accessed without permission, we'll tell you and Discord promptly.
 
 ## Your choices
 
