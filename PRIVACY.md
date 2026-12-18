@@ -1,6 +1,6 @@
 # Tradewynde Privacy Policy
 
-Last updated: December 17, 2026
+Last updated: December 18, 2026
 
 This policy explains what the Tradewynde Discord bot stores about you, why, and how to have it deleted. "We" means the operator of Tradewynde.
 
@@ -47,7 +47,7 @@ We don't share it with anyone else.
 
 ## Where it's kept and for how long
 
-Your data is kept in a database on a computer that we run. We keep it while the game is running, including past seasons, unless you delete it. Daily backups are kept for about two weeks and then replaced. Technical logs are kept only as long as they're useful for fixing problems.
+Your data is kept in a database on a computer that we run. We keep it while the game is running, including past seasons, unless you delete it. Daily backups are kept for about two weeks and then replaced. Technical logs are kept for about two weeks.
 
 We take reasonable steps to protect your data, but no system is perfectly secure.
 

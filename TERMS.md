@@ -1,6 +1,6 @@
 # Tradewynde Terms of Service
 
-Last updated: December 17, 2026
+Last updated: December 18, 2026
 
 Tradewynde is a free multiplayer strategy game played through a Discord bot. "We" and "us" mean the operator of Tradewynde. By adding the bot to a server or using its commands, you agree to these terms. If you don't agree, please don't use it.
 
