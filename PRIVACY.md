@@ -1,6 +1,6 @@
 # Tradewynde Privacy Policy
 
-Last updated: December 18, 2026
+Last updated: December 19, 2026
 
 This policy explains what the Tradewynde Discord bot stores about you, why, and how to have it deleted. "We" means the operator of Tradewynde.
 
@@ -40,6 +40,7 @@ If privacy law in your country requires a legal basis, ours is providing the gam
 ## Who can see it
 
 - **Other players** can see your username and parts of your progress, such as your guild, ranking and battles.
+- **The gazette**, a weekly in-game bulletin, prints the names of players who make the news, for example by winning a duel or making a large sale. It can be read with `/gazette`, and the operator of a server can have it posted in a channel there. You can turn your name off in `/privacy`, and you then appear as "an unnamed merchant", in past issues as well as new ones.
 - **Discord** carries everything the bot sends and receives, under [its own privacy policy](https://discord.com/privacy).
 - **Authorities**, only if the law requires it.
 
@@ -49,7 +50,9 @@ We don't share it with anyone else.
 
 Your data is kept in a database on a computer that we run. The game is played in seasons. We keep your data from a season until 90 days after that season ends, or until the next season begins if that is later, and then delete it. You can delete it sooner yourself.
 
-What we keep after that is the hall of fame: for each player who finished the season, their name in the game, guild name, final rank and score. Each entry also holds a scrambled code made from your Discord ID, so that `/privacy` can still find your entry and remove it. Hall of fame entries are kept for as long as the game runs.
+What we keep after that is the hall of fame: for each player who finished the season, their name in the game, guild name, final rank and score. Each entry also holds a scrambled code made from your Discord ID, so that `/privacy` can still find your entry and remove it. The titles you held when the season ended are kept under the same scrambled code, so that you get them back if you play a later season. Hall of fame entries and kept titles are kept for as long as the game runs.
+
+Past issues of the gazette are also kept. They hold no names, and when your data is deleted, by you or at the end of the 90 days, every story about you is removed from them.
 
 Daily backups are kept for about two weeks and then replaced. Technical logs are kept for about two weeks.
 
@@ -61,7 +64,8 @@ Use the `/privacy` command in Discord. Only you can see what it shows. It lets y
 
 - **see** what we store about you, and download a full copy
 - **correct** your name in the game to match your Discord name
-- **delete** everything we store about you, in every season, including your hall of fame entries
+- **choose** whether the gazette prints your name
+- **delete** everything we store about you, in every season, including your hall of fame entries, kept titles and gazette stories
 
 Deleting happens at once and can't be undone. It removes your characters and everything that belonged to them. A guild you lead passes to another member, or is removed if you're its only member. If you're in the middle of a fight, you can delete as soon as it ends. Your data leaves our backups about two weeks later.
 
