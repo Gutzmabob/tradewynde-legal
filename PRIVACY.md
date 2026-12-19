@@ -47,7 +47,11 @@ We don't share it with anyone else.
 
 ## Where it's kept and for how long
 
-Your data is kept in a database on a computer that we run. We keep it while the game is running, including past seasons, unless you delete it. Daily backups are kept for about two weeks and then replaced. Technical logs are kept for about two weeks.
+Your data is kept in a database on a computer that we run. The game is played in seasons. We keep your data from a season until 90 days after that season ends, or until the next season begins if that is later, and then delete it. You can delete it sooner yourself.
+
+What we keep after that is the hall of fame: for each player who finished the season, their name in the game, guild name, final rank and score. Each entry also holds a scrambled code made from your Discord ID, so that `/privacy` can still find your entry and remove it. Hall of fame entries are kept for as long as the game runs.
+
+Daily backups are kept for about two weeks and then replaced. Technical logs are kept for about two weeks.
 
 We take reasonable steps to protect your data, but no system is perfectly secure. If we learn that your data was accessed without permission, we'll tell you and Discord promptly.
 
@@ -57,7 +61,7 @@ Use the `/privacy` command in Discord. Only you can see what it shows. It lets y
 
 - **see** what we store about you, and download a full copy
 - **correct** your name in the game to match your Discord name
-- **delete** everything we store about you, in every season
+- **delete** everything we store about you, in every season, including your hall of fame entries
 
 Deleting happens at once and can't be undone. It removes your characters and everything that belonged to them. A guild you lead passes to another member, or is removed if you're its only member. If you're in the middle of a fight, you can delete as soon as it ends. Your data leaves our backups about two weeks later.
 
