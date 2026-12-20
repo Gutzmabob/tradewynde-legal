@@ -15,6 +15,7 @@ This policy explains what the Tradewynde Discord bot stores about you, why, and 
 
 - Your game progress, such as gold, items, location, skills, guild, battles, trades and scores
 - What you have done in each town, such as visits, trades and standing orders, which that town's merchant remembers
+- Your dealings with each merchant house, such as roads you both worked, deals made, gold you put into its runs, and caravans of theirs you robbed
 - Names and text you write in the game, such as guild names and messages in guild invitations and applications
 - Your notification settings, including quiet hours and time zone if you set them
 - The notifications the game has sent you
